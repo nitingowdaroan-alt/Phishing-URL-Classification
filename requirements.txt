@@ -1,0 +1,34 @@
+# Core ML and Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+joblib>=1.3.0
+
+# URL Parsing and Feature Extraction
+tldextract>=5.1.0
+
+# API Framework
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.5.0
+
+# Optional: NLP Enhancement
+# nltk>=3.8.0
+# spacy>=3.7.0
+
+# Optional: Web Scraping (for URL content analysis)
+# requests>=2.31.0
+# beautifulsoup4>=4.12.0
+
+# Optional: Experiment Tracking
+# mlflow>=2.9.0
+
+# Optional: Class Imbalance Handling
+imbalanced-learn>=0.11.0
+
+# Testing
+pytest>=7.4.0
+
+# Development
+python-multipart>=0.0.6

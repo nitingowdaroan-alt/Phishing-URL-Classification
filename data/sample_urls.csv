@@ -1,0 +1,188 @@
+url,label,email_subject,email_body
+https://www.google.com/search?q=python,0,,
+https://www.amazon.com/dp/B08N5WRWNW,0,,
+https://github.com/microsoft/vscode,0,,
+https://stackoverflow.com/questions/tagged/python,0,,
+https://www.youtube.com/watch?v=dQw4w9WgXcQ,0,,
+https://www.linkedin.com/in/johndoe,0,,
+https://twitter.com/elonmusk,0,,
+https://www.facebook.com/profile.php?id=123456,0,,
+https://www.reddit.com/r/programming/,0,,
+https://www.wikipedia.org/wiki/Machine_learning,0,,
+https://www.nytimes.com/2024/01/15/technology/ai.html,0,,
+https://docs.python.org/3/library/urllib.html,0,,
+https://numpy.org/doc/stable/reference/,0,,
+https://scikit-learn.org/stable/modules/linear_model.html,0,,
+https://fastapi.tiangolo.com/tutorial/,0,,
+https://www.microsoft.com/en-us/windows,0,,
+https://www.apple.com/iphone/,0,,
+https://www.netflix.com/browse,0,,
+https://www.spotify.com/us/premium/,0,,
+https://www.dropbox.com/home,0,,
+https://mail.google.com/mail/u/0/,0,,
+https://drive.google.com/drive/my-drive,0,,
+https://www.paypal.com/myaccount/home,0,,
+https://www.ebay.com/itm/123456789,0,,
+https://www.etsy.com/shop/handmade,0,,
+https://www.airbnb.com/rooms/12345678,0,,
+https://www.booking.com/hotel/us/marriott.html,0,,
+https://www.expedia.com/flights,0,,
+https://www.zillow.com/homes/san-francisco-ca/,0,,
+https://www.indeed.com/jobs?q=software+engineer,0,,
+https://www.glassdoor.com/Reviews/google-reviews.htm,0,,
+https://www.coursera.org/learn/machine-learning,0,,
+https://www.udemy.com/course/python-bootcamp/,0,,
+https://www.khanacademy.org/math/algebra,0,,
+https://www.medium.com/towards-data-science,0,,
+https://www.dev.to/programming,0,,
+https://www.hackernews.com/,0,,
+https://www.bbc.com/news/technology,0,,
+https://www.cnn.com/business/tech,0,,
+https://www.theguardian.com/technology,0,,
+https://www.washingtonpost.com/technology/,0,,
+https://www.npr.org/sections/technology/,0,,
+https://www.techcrunch.com/,0,,
+https://www.wired.com/category/security/,0,,
+https://www.arstechnica.com/,0,,
+https://www.theverge.com/tech,0,,
+https://www.engadget.com/,0,,
+https://www.cnet.com/tech/,0,,
+https://www.zdnet.com/,0,,
+http://secure-paypal-login.tk/verify-account?id=12345&ref=email,1,Urgent: Verify Your PayPal Account,Your account has been limited. Click here to verify.
+http://amaz0n-secure-signin.xyz/login.php,1,Amazon Account Suspended,Your Amazon account requires verification.
+http://192.168.1.100/banking/login.asp,1,Bank Security Alert,Please confirm your identity.
+http://bit.ly/3xsuspicious-link,1,You Won $1000!,Click to claim your prize now!
+http://microsoft-support-verify.tk/update.html,1,Microsoft Account Alert,Your account will be suspended.
+http://secure-facebook-login.ml/auth.php?redirect=home,1,Facebook Security Notice,Unusual activity detected.
+http://g00gle-drive-share.ga/document/edit?id=fake123,1,Shared Document,Someone shared a document with you.
+http://netflix-billing-update.cf/payment.php,1,Netflix Payment Failed,Update your payment method.
+http://apple-id-verify.gq/confirm.html,1,Apple ID Locked,Your Apple ID has been locked.
+http://dropbox-file-share.pw/download.php?file=important,1,Dropbox File Shared,Download your shared file.
+http://linkedin-message-view.cc/inbox.php,1,LinkedIn: New Message,You have a new message from recruiter.
+http://instagram-verify-account.club/verify.html,1,Instagram Verification,Verify your account to continue.
+http://twitter-suspended-appeal.top/appeal.php,1,Twitter Account Suspended,Appeal your suspension now.
+http://wells-fargo-secure.xyz/online-banking/,1,Wells Fargo Alert,Suspicious activity on your account.
+http://chase-verify-identity.tk/secure/login.asp,1,Chase Bank Security,Verify your identity now.
+http://bank-of-america-alert.ml/update.php,1,BofA Account Alert,Your account needs attention.
+http://citibank-secure-login.ga/auth/,1,Citibank Security Notice,Action required on your account.
+http://usps-package-delivery.cf/tracking.php?id=123456,1,USPS Delivery Notice,Your package could not be delivered.
+http://fedex-shipment-confirm.gq/confirm.asp,1,FedEx Shipping Update,Confirm your delivery address.
+http://ups-delivery-failed.pw/reschedule.php,1,UPS Delivery Failed,Reschedule your delivery.
+http://irs-tax-refund.cc/claim.html,1,IRS Tax Refund,Claim your tax refund now.
+http://social-security-update.club/verify.php,1,Social Security Notice,Update your information.
+http://dmv-license-renewal.top/renew.asp,1,DMV License Expiring,Renew your license online.
+http://coinbase-verify-wallet.xyz/wallet.php,1,Coinbase Security,Verify your crypto wallet.
+http://blockchain-wallet-alert.tk/secure.html,1,Blockchain Alert,Unusual activity detected.
+http://binance-security-check.ml/2fa.php,1,Binance 2FA Required,Enable 2FA for security.
+http://crypto-airdrop-claim.ga/claim.asp,1,Free Crypto Airdrop,Claim your free tokens.
+http://bitcoin-investment-double.cf/invest.php,1,Double Your Bitcoin,Invest now for 200% returns.
+http://whatsapp-verify-number.gq/verify.html,1,WhatsApp Verification,Verify your phone number.
+http://telegram-premium-free.pw/premium.php,1,Free Telegram Premium,Get premium for free.
+http://zoom-meeting-invitation.cc/join.asp,1,Zoom Meeting Invite,Join the meeting now.
+http://teams-meeting-urgent.club/meeting.php,1,Microsoft Teams Alert,Urgent meeting request.
+http://slack-workspace-invite.top/invite.html,1,Slack Workspace Invite,Join our workspace.
+http://google-docs-shared.xyz/doc.php?id=fake,1,Google Docs Shared,View the shared document.
+http://onedrive-file-share.tk/download.asp,1,OneDrive File Shared,Download your file.
+http://icloud-storage-full.ml/upgrade.php,1,iCloud Storage Full,Upgrade your storage.
+http://adobe-license-expire.ga/renew.html,1,Adobe License Expiring,Renew your license.
+http://office365-password-expire.cf/reset.php,1,Office 365 Alert,Your password is expiring.
+http://walmart-gift-card.gq/claim.asp,1,Walmart Gift Card,Claim your $500 gift card.
+http://target-rewards-bonus.pw/redeem.php,1,Target Rewards,Redeem your bonus points.
+http://costco-membership-renew.cc/renew.html,1,Costco Membership,Renew your membership.
+http://best-buy-order-confirm.club/confirm.asp,1,Best Buy Order,Confirm your order details.
+http://home-depot-survey-prize.top/survey.php,1,Home Depot Survey,Complete survey for prize.
+http://lowes-customer-reward.xyz/reward.html,1,Lowe's Reward,Claim your customer reward.
+http://starbucks-free-coffee.tk/claim.asp,1,Free Starbucks Coffee,Get your free drink.
+http://mcdonalds-survey-winner.ml/prize.php,1,McDonald's Survey,You won a free meal.
+http://subway-loyalty-reward.ga/redeem.html,1,Subway Rewards,Redeem your free sub.
+http://dominos-free-pizza.cf/order.asp,1,Domino's Free Pizza,Claim your free pizza.
+https://www.google.com/maps/place/New+York,0,,
+https://calendar.google.com/calendar/r,0,,
+https://www.office.com/launch/word,0,,
+https://www.icloud.com/photos/,0,,
+https://www.dropbox.com/transfer,0,,
+https://trello.com/b/12345/board,0,,
+https://www.notion.so/workspace,0,,
+https://www.figma.com/file/design,0,,
+https://www.canva.com/design/create,0,,
+https://www.slack.com/workspace,0,,
+https://discord.com/channels/@me,0,,
+https://www.twitch.tv/directory,0,,
+https://www.pinterest.com/explore,0,,
+https://www.tumblr.com/dashboard,0,,
+https://www.quora.com/topic/Technology,0,,
+https://www.producthunt.com/,0,,
+https://news.ycombinator.com/,0,,
+https://www.stripe.com/docs,0,,
+https://www.shopify.com/admin,0,,
+https://www.squarespace.com/templates,0,,
+https://www.wordpress.com/start,0,,
+https://www.wix.com/website/builder,0,,
+https://www.godaddy.com/domains,0,,
+https://www.namecheap.com/,0,,
+https://www.cloudflare.com/plans/,0,,
+https://aws.amazon.com/console/,0,,
+https://cloud.google.com/console,0,,
+https://portal.azure.com/,0,,
+https://www.digitalocean.com/,0,,
+https://www.heroku.com/dashboard,0,,
+https://www.vercel.com/dashboard,0,,
+https://www.netlify.com/,0,,
+https://www.mongodb.com/cloud/atlas,0,,
+https://www.postgresql.org/docs/,0,,
+https://www.mysql.com/products/,0,,
+https://redis.io/documentation,0,,
+https://www.elastic.co/elasticsearch/,0,,
+https://www.docker.com/products/,0,,
+https://kubernetes.io/docs/,0,,
+https://www.terraform.io/docs/,0,,
+https://www.ansible.com/,0,,
+https://www.jenkins.io/doc/,0,,
+https://www.gitlab.com/explore,0,,
+https://bitbucket.org/product,0,,
+https://www.atlassian.com/software/jira,0,,
+https://www.asana.com/product,0,,
+https://www.monday.com/,0,,
+https://www.basecamp.com/,0,,
+https://www.airtable.com/,0,,
+https://www.miro.com/app/,0,,
+http://paypa1-secure.com/login?return_to=/wallet,1,PayPal Account Limited,Your account access is limited.
+http://arnazon.net/signin?ref=nav_signin,1,Amazon Security Alert,Verify your account now.
+http://facebok-security.com/checkpoint/,1,Facebook Login Required,Complete security check.
+http://verify-appleid.com/iforgot/,1,Apple ID Verification,Verify your Apple ID.
+http://accounts-google.info/signin/v2/,1,Google Account Alert,Unusual sign-in activity.
+http://secure-wellsfarg0.com/online/,1,Wells Fargo Notice,Account verification required.
+http://chase-online.net/secure/auth/,1,Chase Bank Alert,Confirm your identity.
+http://bankofamerrica.net/online-banking/,1,BofA Security,Action required immediately.
+http://login-micr0soft.com/common/oauth2/,1,Microsoft Account,Password reset required.
+http://nettflix-billing.com/payment/update/,1,Netflix Payment Issue,Update payment method.
+http://account-verify-paypal.com/cgi-bin/webscr,1,Verify PayPal Account,Complete verification process.
+http://secure-signin-amazon.com/ap/signin,1,Amazon Account Issue,Verify your account.
+http://facebook-checkpoint-verify.com/login/,1,Facebook Security,Complete security checkpoint.
+http://appleid-support-verify.com/manage/,1,Apple Support,Your Apple ID was used.
+http://google-account-recovery.net/signin/,1,Google Recovery,Recover your account.
+http://wellsfargo-alert-secure.com/verify/,1,Wells Fargo Security,Suspicious activity detected.
+http://chase-alert-verify.com/secure/login/,1,Chase Security Alert,Verify account activity.
+http://bankofamerica-secure-login.com/auth/,1,Bank of America,Complete verification.
+http://microsoft-365-verify.com/login/,1,Microsoft 365 Alert,License verification needed.
+http://netflix-account-verify.com/update/,1,Netflix Account,Verify account details.
+https://shop.lego.com/en-US/,0,,
+https://www.nike.com/launch,0,,
+https://www.adidas.com/us/,0,,
+https://www.underarmour.com/en-us/,0,,
+https://www.rei.com/learn/expert-advice,0,,
+https://www.patagonia.com/shop/,0,,
+https://www.northface.com/,0,,
+https://www.columbia.com/,0,,
+https://www.llbean.com/,0,,
+https://www.backcountry.com/,0,,
+https://www.moosejaw.com/,0,,
+https://www.campmor.com/,0,,
+https://www.rei.com/product/,0,,
+https://www.dickssportinggoods.com/,0,,
+https://www.academy.com/,0,,
+https://www.footlocker.com/,0,,
+https://www.finishline.com/,0,,
+https://www.champssports.com/,0,,
+https://www.eastbay.com/,0,,
+https://www.jdsports.com/,0,,
